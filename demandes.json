@@ -1,0 +1,40 @@
+[
+    {
+        "prenom": "vlad",
+        "nom": "condor",
+        "telephone": "0798654354",
+        "email": "gef@fake.com",
+        "vehicule": {
+            "marque": "renault",
+            "modele": "clio 4",
+            "annee": "2019",
+            "immatriculation": "ag-654-gh",
+            "kilometrage": "130"
+        },
+        "probleme": {
+            "description": "plaquettes de frein usées",
+            "voiture_roulante": "oui",
+            "voyant_allume": "oui"
+        },
+        "statut": "traitée"
+    },
+    {
+        "prenom": "vlad",
+        "nom": "trilo",
+        "telephone": "0743524647",
+        "email": "hred@roro.com",
+        "vehicule": {
+            "marque": "pegeaut",
+            "modele": "hgsfrd",
+            "annee": "2009",
+            "immatriculation": "56-ABC-RT",
+            "kilometrage": "123"
+        },
+        "probleme": {
+            "description": "parbrise cassé",
+            "voiture_roulante": "oui",
+            "voyant_allume": "non"
+        },
+        "statut": "traitée"
+    }
+]
